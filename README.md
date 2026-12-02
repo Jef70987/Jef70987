@@ -1,5 +1,5 @@
 <div align="center">
-
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Jef70987&theme=0)](https://git-wrapped.com/profiles/Jef70987)
 # 👨‍💻 Japheth Masinde
 
 ![Full-Stack](https://img.shields.io/badge/Full--Stack-Developer-blue?style=for-the-badge) ![AppSec](https://img.shields.io/badge/Application-Security-red?style=for-the-badge) ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Enthusiast-brightgreen?style=for-the-badge)
